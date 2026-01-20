@@ -1,0 +1,4 @@
+Order_ID,Order_Date,Customer_Name,Region,Sales
+O-1001,2023-01-10,John Doe,East,500
+O-1002,2023-01-12,Jane Smith,West,750
+O-1003,2023-01-15,Rahul Kumar,South,620
